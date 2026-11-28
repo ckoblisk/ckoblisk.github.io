@@ -86,7 +86,7 @@ h3 {
 
 .about {
     max-width: 1000px;
-    margin: 100px auto 100px auto;
+    margin: 100px auto;
     display: flex;
     align-items: center;
 }
@@ -324,6 +324,78 @@ td {
     box-shadow: 0px 5px 15px #B9BD91;
     border-radius: 20px;
     padding: 20px 20px 25px 20px;
+}
+
+.why {
+    margin: 100px auto;
+    text-align: center;
+    background-color: #DBDFAC;
+    padding: 50px;
+}
+
+.why h2 {
+    padding-bottom: 10px;
+}
+
+.why p {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 150%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.effects {
+    margin: 100px auto;
+    text-align: left;
+    max-width: 1000px;
+}
+
+.effects h2 {
+    padding-bottom: 10px;
+}
+
+.effects p {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 150%;
+}
+
+.effect1, .effect2, .effect3 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.effect1 img {
+    float: right;
+    max-width: 300px;
+    max-height: auto;
+    margin-left: 50px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px #AAAAAA;
+}
+
+.effect2 img {
+    float: left;
+    max-width: 300px;
+    max-height: auto;
+    margin-right: 50px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px #AAAAAA;
+}
+
+.effect3 img {
+    float: right;
+    max-width: 300px;
+    max-height: auto;
+    margin-left: 50px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px #AAAAAA;
 }
 
 footer {
