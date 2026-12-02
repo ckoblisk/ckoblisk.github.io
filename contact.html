@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dying Languages / Contact</title>
+    <meta name="description" content="Reach out through email and fill out the feedback form to keep Dying Languages in tip-top shape.">
+    <title>Contact | Dying Languages</title>
     <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="/images/icon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
@@ -32,8 +33,60 @@
     </header>
 
     <main>
+        
+        <div class="emailcontact">
+            <h2>Contact Dying Languages</h2>
+            <p>If you have any questions or concerns regarding Dying Languages, feel free to reach out by <a href="mailto:ckoblisk@asu.edu">email</a>. In addition, consider filling out the feedback form below to help Dying Languages be the best it can be.</p>
+        </div>
 
-
+        <div class="feedbackform">
+            <h2>Feedback Form</h2>
+            <form action="#" method="get">
+                <div>
+                    <label for="email">Email Address:</label>
+                    <div>
+                        <input type="text" name="email" id="email" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="q1">I found the content on Dying Languages engaging.</label>
+                    <div>
+                        <select id="q1" name="q1">
+                            <option value="1">Strongly disagree</option>
+                            <option value="2">Disagree</option>
+                            <option value="3" selected>Neither agree nor disagree</option>
+                            <option value="4">Agree</option>
+                            <option value="5">Strongly agree</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="q2">I came away from the content on Dying Languages with a greater appreciation for language.</label>
+                    <div>
+                        <select id="q2" name="q2">
+                            <option value="1">Strongly disagree</option>
+                            <option value="2">Disagree</option>
+                            <option value="3" selected>Neither agree nor disagree</option>
+                            <option value="4">Agree</option>
+                            <option value="5">Strongly agree</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="q3">Overall, I was satisfied with my experience visiting Dying Languages.</label>
+                    <div>
+                        <select id="q3" name="q3">
+                            <option value="1">Strongly disagree</option>
+                            <option value="2">Disagree</option>
+                            <option value="3" selected>Neither agree nor disagree</option>
+                            <option value="4">Agree</option>
+                            <option value="5">Strongly agree</option>
+                        </select>
+                    </div>
+                </div>
+                <input type="submit" value="Submit Form">
+            </form>
+        </div>
 
     </main>
 
